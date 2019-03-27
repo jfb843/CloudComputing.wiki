@@ -16,9 +16,8 @@ We spent the first checkpoint familiarizing with Apache Hadoop and explored opti
 * Learned to install Hadoop locally 
 * Researched which resources would be the most helpful scheduling heuristic for our model. We decided to focus on predicting expected time.
   * Links to papers:
-
   * Izakian, Hesam, et al. “Comparison of Heuristics for Scheduling Independent Tasks on Heterogeneous Distributed Environments.” 2009 International Joint Conference on Computational Sciences and Optimization, 2009, doi:10.1109/cso.2009.487.
-         * https://ieeexplore.ieee.org/document/5193632 
+         *  https://ieeexplore.ieee.org/document/5193632 
      * Reig, Gemma, et al. “Prediction of Job Resource Requirements for Deadline Schedulers to Manage High-Level SLAs on the Cloud.” 2010 Ninth IEEE International Symposium on Network Computing and Applications, 2010, doi:10.1109/nca.2010.28.
         *  https://ieeexplore.ieee.org/document/5598218fbclid=IwAR2EzUmJVZoTxkRGG89k9MHREyz9SvMd9IphIkFuh0Ar9IkwXVBJHYuU4bs
 
