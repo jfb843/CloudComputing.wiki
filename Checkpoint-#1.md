@@ -8,6 +8,6 @@
 
 # Next Steps  
 
-# Code Repository: 
+# Code Repository
 We will have our code on this GitHub repository.       
 
