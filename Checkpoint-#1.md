@@ -7,6 +7,7 @@ We spent the first checkpoint familiarizing with Apache Hadoop and explored opti
 * Familiarized Hadoop's functions: https://blog.matthewrathbone.com/2013/04/17/what-is-hadoop.html
 * Set up Google Dataproc in order to run Apache Hadoop on Google Cloud Platform: https://medium.com/google-cloud/launch-a-hadoop-cluster-in-90-seconds-or-less-in-google-cloud-dataproc-b3acc1c02598 
 * Filled out Wiki's project status and next steps 
+* Downloaded Kaggle CLI: https://github.com/Kaggle/kaggle-api
 
 ### Heather Han:
 * Learned to install Hadoop locally 
