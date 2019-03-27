@@ -1,12 +1,28 @@
 # Current Project Status
+We spent the first checkpoint familiarizing with Apache Hadoop and explored options to run it locally or externally. Because Dataproc allows us to run Hadoop easily on Google Cloud Platform, we decided with this option and have now set up the necessary clusters to run scripts. Additionally, we have done more literature review in order to find which "resources" are most important to predict for popular scheduling heuristics. Lastly, we explored and accumulated data sets of varying sizes to prepare as inputs into our machine learning model. 
 
 # Member's Work
-* Amy He:
-* Heather Han:
-* Jennifer Baron:
-* Sharmila Tamby:
+### Amy He
+* Learned to install Hadoop locally 
+* Familiarized Hadoop's functions: https://blog.matthewrathbone.com/2013/04/17/what-is-hadoop.html
+* Set up Google Dataproc in order to run Apache Hadoop on Google Cloud Platform: https://medium.com/google-cloud/launch-a-hadoop-cluster-in-90-seconds-or-less-in-google-cloud-dataproc-b3acc1c02598 
+* Filled out Wiki's project status and next steps 
+
+### Heather Han:
+* Learned to install Hadoop locally 
+
+### Jennifer Baron:
+* Learned to install Hadoop locally 
+
+### Sharmila Tamby:
+* Learned to install Hadoop locally 
 
 # Next Steps  
+* Prepare for midterm presentation
+* Create a script to wget datasets
+* Literature review to have a list of preliminary features to predict time and memory to complete jobs
+* Create a variety of scripts with different combinations of commands (grep, sort, sum, max, min)
+* Implement the basic architecture for GLM, Ridge Regression, and Decision Tree models 
 
 # Code Repository
 We will have our code on this GitHub repository.       
