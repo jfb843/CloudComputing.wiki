@@ -14,7 +14,7 @@ We spent the first checkpoint familiarizing with Apache Hadoop and explored opti
 
 ### Jennifer Baron:
 * Learned to install Hadoop locally 
-* Researched which resources would be the most helpful scheduling heuristic for our model. We decided to focus on predicting expected time.
+* Researched which resources would be the most helpful scheduling heuristic for our model. We decided to focus on predicting expected time for our scheduling model. The paper by Izakian, Hesam, et al, mentions many different types of heuristics which all use time as a measure to predict various tasks. We originally thought about also focusing on predicting memory. However, after reading the paper by Reig, Gemma, et al. we deciding against predicting memory. The paper mentions that, "predicting memory is less accurate" when it comes to scheduling algorithms.
   * Links to papers:
   * Izakian, Hesam, et al. “Comparison of Heuristics for Scheduling Independent Tasks on Heterogeneous Distributed Environments.” 2009 International Joint Conference on Computational Sciences and Optimization, 2009, doi:10.1109/cso.2009.487
        * https://ieeexplore.ieee.org/document/5193632 
