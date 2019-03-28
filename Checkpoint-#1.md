@@ -11,6 +11,9 @@ We spent the first checkpoint familiarizing with Apache Hadoop and explored opti
 
 ### Heather Han
 * Learned to install Hadoop locally 
+* Found medium and large datasets on Kaggle
+* Downloaded Kaggle API: https://github.com/Kaggle/kaggle-api
+* Wrote bash script to download all datasets
 
 ### Jennifer Baron
 * Learned to install Hadoop locally 
@@ -25,7 +28,6 @@ We spent the first checkpoint familiarizing with Apache Hadoop and explored opti
 
 # Next Steps  
 * Prepare for midterm presentation
-* Create a script to wget datasets
 * Literature review to have a list of preliminary features to predict time and memory to complete jobs
 * Create a variety of scripts with different combinations of commands (grep, sort, sum, max, min)
 * Implement the basic architecture for GLM, Ridge Regression, and Decision Tree models 
