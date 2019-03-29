@@ -37,7 +37,9 @@ Finally, we explored how file length relates to the length of the job. Results a
 * Downloaded Kaggle CLI: https://github.com/Kaggle/kaggle-api
 
 # Preliminary Results
-Below is a graph showing how the length of a file relates to time it takes to sort the file by a specific column.
+Below is a graph of the ranges in time it takes to sort the files by a specific column:
+
+![](https://github.com/jfb843/CloudComputing/blob/master/Time_Range_Sort.JPG)
 
 # Next Steps  
 * Prepare for midterm presentation
