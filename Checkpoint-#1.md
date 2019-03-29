@@ -25,6 +25,10 @@ We spent the first checkpoint familiarizing with Apache Hadoop and explored opti
 
 ### Sharmila Tamby
 * Learned to install Hadoop locally 
+* Familiarized Hadoop's functions: https://blog.matthewrathbone.com/2013/04/17/what-is-hadoop.html
+* Found and downloaded datasets of varying sizes to use in our model (small datasets < 10 MB, medium 10 MB-1 GB, large > 1GB)
+* Parsed through each data set to determine which functions (grep, sort, max, min, etc.) will be used on which columns 
+* Downloaded Kaggle CLI: https://github.com/Kaggle/kaggle-api
 
 # Next Steps  
 * Prepare for midterm presentation
