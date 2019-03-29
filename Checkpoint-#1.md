@@ -10,6 +10,7 @@ Finally, we explored how file length relates to the length of the job. Results a
 * Set up Google Dataproc in order to run Apache Hadoop on Google Cloud Platform: https://medium.com/google-cloud/launch-a-hadoop-cluster-in-90-seconds-or-less-in-google-cloud-dataproc-b3acc1c02598 
 * Filled out Wiki's project status and next steps 
 * Downloaded Kaggle CLI: https://github.com/Kaggle/kaggle-api
+* Ran plots for preliminary results below to show what range of data we have so far
 
 ### Heather Han
 * Learned to install Hadoop locally 
