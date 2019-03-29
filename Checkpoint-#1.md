@@ -1,5 +1,6 @@
 # Current Project Status
 We spent the first checkpoint familiarizing with Apache Hadoop and explored options to run it locally or externally. Because Dataproc allows us to run Hadoop easily on Google Cloud Platform, we decided with this option and have now set up the necessary clusters to run scripts. Additionally, we have done more literature review in order to find which "resources" are most important to predict for popular scheduling heuristics. Lastly, we explored and accumulated data sets of varying sizes to prepare as inputs into our machine learning model. 
+The datasets and the functions we plan to apply to different columns can be found here: https://docs.google.com/spreadsheets/d/1WhPQ2AdIrok9ErhteFTvij7eMW7_6Q7YXet6LHuInYE/edit?usp=sharing
 
 # Member's Work
 ### Amy He
