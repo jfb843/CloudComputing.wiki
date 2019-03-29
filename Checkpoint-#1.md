@@ -15,6 +15,7 @@ The datasets and the functions we plan to apply to different columns can be foun
 * Found medium and large datasets on Kaggle
 * Downloaded Kaggle API: https://github.com/Kaggle/kaggle-api
 * Wrote bash script to download all datasets
+* Set up Google Dataproc in order to run Apache Hadoop on Google Cloud Platform: https://medium.com/google-cloud/launch-a-hadoop-cluster-in-90-seconds-or-less-in-google-cloud-dataproc-b3acc1c02598 
 
 ### Jennifer Baron
 * Learned to install Hadoop locally 
@@ -24,6 +25,7 @@ The datasets and the functions we plan to apply to different columns can be foun
   * Reig, Gemma, et al. “Prediction of Job Resource Requirements for Deadline Schedulers to Manage High-Level SLAs on the Cloud.” 2010 Ninth IEEE International Symposium on Network Computing and Applications, 2010, doi:10.1109/nca.2010.28.
        *  https://ieeexplore.ieee.org/document/5598218fbclid=IwAR2EzUmJVZoTxkRGG89k9MHREyz9SvMd9IphIkFuh0Ar9IkwXVBJHYuU4bs
 * Downloaded Kaggle API: https://github.com/Kaggle/kaggle-api
+* Set up Google Dataproc in order to run Apache Hadoop on Google Cloud Platform: https://medium.com/google-cloud/launch-a-hadoop-cluster-in-90-seconds-or-less-in-google-cloud-dataproc-b3acc1c02598 
 
 ### Sharmila Tamby
 * Learned to install Hadoop locally 
