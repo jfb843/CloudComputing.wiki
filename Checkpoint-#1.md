@@ -23,12 +23,14 @@ The datasets and the functions we plan to apply to different columns can be foun
        * https://ieeexplore.ieee.org/document/5193632 
   * Reig, Gemma, et al. “Prediction of Job Resource Requirements for Deadline Schedulers to Manage High-Level SLAs on the Cloud.” 2010 Ninth IEEE International Symposium on Network Computing and Applications, 2010, doi:10.1109/nca.2010.28.
        *  https://ieeexplore.ieee.org/document/5598218fbclid=IwAR2EzUmJVZoTxkRGG89k9MHREyz9SvMd9IphIkFuh0Ar9IkwXVBJHYuU4bs
+* Downloaded Kaggle API: https://github.com/Kaggle/kaggle-api
 
 ### Sharmila Tamby
 * Learned to install Hadoop locally 
 * Familiarized Hadoop's functions: https://blog.matthewrathbone.com/2013/04/17/what-is-hadoop.html
 * Found and downloaded datasets of varying sizes to use in our model (small datasets < 10 MB, medium 10 MB-1 GB, large > 1GB)
 * Parsed through each data set to determine which functions (grep, sort, max, min, etc.) will be used on which columns 
+* Set up Google Dataproc in order to run Apache Hadoop on Google Cloud Platform: https://medium.com/google-cloud/launch-a-hadoop-cluster-in-90-seconds-or-less-in-google-cloud-dataproc-b3acc1c02598 
 * Downloaded Kaggle CLI: https://github.com/Kaggle/kaggle-api
 
 # Next Steps  
@@ -36,7 +38,9 @@ The datasets and the functions we plan to apply to different columns can be foun
 * Literature review to have a list of preliminary features to predict time and memory to complete jobs
 * Create a variety of scripts with different combinations of commands (grep, sort, sum, max, min)
 * Implement the basic architecture for GLM, Ridge Regression, and Decision Tree models 
+* Add larger datasets (potentially genomic datasets) in the future to test on
 
 # Code Repository
-We will have our code on this GitHub repository.       
+We will have our code on this GitHub repository.
+* datasets.sh is a script to download all the datasets we plan to test and train on. To run: ./datasets.sh
 
