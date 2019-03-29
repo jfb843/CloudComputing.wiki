@@ -40,7 +40,7 @@ The datasets and the functions we plan to apply to different columns can be foun
 * Literature review to have a list of preliminary features to predict time and memory to complete jobs
 * Create a variety of scripts with different combinations of commands (grep, sort, sum, max, min)
 * Implement the basic architecture for GLM, Ridge Regression, and Decision Tree models 
-* Add larger datasets (potentially genomic datasets) in the future to test on
+* Add larger datasets (potentially genomic datasets) to test on
 
 # Code Repository
 We will have our code on this GitHub repository.
