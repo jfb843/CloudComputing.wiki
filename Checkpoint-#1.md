@@ -55,5 +55,4 @@ And here is a graph showing how the file size may relate to the time above. They
 
 # Code Repository
 We will have our code on this GitHub repository.
-* datasets.sh is a script to download all the datasets we plan to test and train on. To run: ./datasets.sh
-
+Commands are written on the README.
