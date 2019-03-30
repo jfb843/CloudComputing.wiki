@@ -42,6 +42,10 @@ Below is a graph of the ranges in time it takes to sort the files by a specific 
 
 ![](https://github.com/jfb843/CloudComputing/blob/master/Time_Range_Sort.JPG)
 
+And here is a graph showing how the file size may relate to the time above. They have a 0.91 correlation, which shows as a proof of concept, that ML can derive predictive features to predict time as a resource for scheduling. 
+
+![](https://github.com/jfb843/CloudComputing/blob/master/Time_Mem_Cor.JPG)
+
 # Next Steps  
 * Prepare for midterm presentation
 * Literature review to have a list of preliminary features to predict time and memory to complete jobs
