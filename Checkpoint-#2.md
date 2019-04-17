@@ -45,6 +45,9 @@
 
 
 # Next Steps
-
+* Incorporate grep and sum commands to our multi-commands model 
+* Include amount of resources available in the cluster as features: We will change cluster configuration such as number of workers for the job, and see whether model can predict resources in various configurations and adapt. 
+* We are currently assuming that each script has the full resources. We will also want to predict script's CPU resource when other scripts are concurrently running at the same time. This will help towards our progressive deadline goal, because we are testing whether a ML model can dynamically predict resources as varying number of scripts run at at time, instead of making one prediction in the beginning of how long a script will take.
+* Create research poster and write final paper 
 
 # Code Repository
