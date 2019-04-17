@@ -38,11 +38,11 @@ Finally, we explored how file length relates to the length of the job. Results a
 # Preliminary Results
 Below is a graph of the ranges in time it takes to sort the files by a specific column:
 
-![](https://github.com/jfb843/CloudComputing/blob/master/Time_Range_Sort.JPG)
+![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/Time_Range_Sort.JPG)
 
 And here is a graph showing how the file size may relate to the time above. They have a 0.91 correlation, which shows as a proof of concept, that ML can derive predictive features to predict time as a resource for scheduling. 
 
-![](https://github.com/jfb843/CloudComputing/blob/master/Time_Mem_Cor.JPG)
+![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/Time_Mem_Cor.JPG)
 
 # Next Steps  
 * Prepare for midterm presentation
