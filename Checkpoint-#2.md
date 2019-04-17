@@ -1,6 +1,9 @@
 # Current Project Status
-1. We created our first linear regression model using **single sort** command on 50 datasets.
-* 
+1. We created our first linear regression model using **single sort** command on 52 datasets.
+The percent error of our model is shown in the figure below.
+![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/lr.png)
+The high error rates are resultant from the 
+
 2. We created our more complex linear regression model using **multi-commands** on over 100 datasets. 
 * 
 3. We planned on how we will tackle the progressive deadline problem by predicting resources dynamically over time (ie. as different workers are available, x number of scripts are running at time 1, and y number of scripts are running at time2).
