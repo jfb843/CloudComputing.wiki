@@ -1,8 +1,7 @@
 # Current Project Status
 1. We created our first linear regression model using **single sort** command on 52 datasets.
-The percent error of our model is shown in the figure below.
+The percent error of our model is shown in the figure below. In general, the model performed well on mid to large datasets and resulted in small percent errors. However, the performance varied for smaller datasets. In particular, we noticed a significant rise in percent error when file sizes dropped below 25 Kb in size.
 ![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/lr.png)
-The high error rates are resultant from the 
 
 2. We created our more complex linear regression model using **multi-commands** on over 100 datasets. 
 * 
@@ -16,7 +15,7 @@ The high error rates are resultant from the
 * Start the architecture for building a linear regression model 
 * **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 5th
-*  Update on preliminary results for initial model 
+*  Update on preliminary results for the initial model 
 *  Plan Midterm Presentation
 * **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 10th
@@ -26,10 +25,10 @@ The high error rates are resultant from the
 * Finalized what features to develop
 * Decided on how to generate 100 datasets from existing datasets
 * Organized how to create scripts that will have multi-commands of varying datasets
-* Create plan to tackle progressive deadlines by simulating different cluster configurations, submitting different amount of work, and finding out the amount of resources that changes dynamically at a given time
-* **Attendees:** Amy, Heather, Sharmila 
+* Create a plan to tackle progressive deadlines by simulating different cluster configurations, submitting different amounts of work, and finding out the amount of resources that change dynamically at a given time
+* **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 17th
-* Met with professor to discuss how to build on feature set and answer questions on progressive deadlines
+* Met with the professor to discuss how to build on the feature set and answer questions on progressive deadlines
 * Finish compiling datasets and running script to generate 100 scripts to prepare for label space and modeling
 * **Attendees:** Amy, Heather, Jennifer, Sharmila 
 
