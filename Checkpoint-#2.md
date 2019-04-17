@@ -4,7 +4,8 @@ The percent error of our model is shown in the figure below between train datase
 ![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/lr.png)
 
 2. We created our more complex linear regression model using **multi-commands** on over 100 datasets. 
-* 
+* From our original 52 datasets, we took in our TA's advice to use the existing datasets to generate > 100 datasets. We randomly duplicated all the files to create files of various sizes and also wrote scripts to properly concatenate various combinations of files together. With these 100 files, we split 70% of them into "train" files and the rest into "test" files. We then generated 100 scripts that has 1-3 commands of either sort, max, or min on random columns. For 70 of the scripts, it would randomly use different combinations of "train" files. For 30 of the scripts, it would randomly use different combinations of "test" files. 
+
 3. We planned on how we will tackle the progressive deadline problem by predicting resources dynamically over time (ie. as different workers are available, x number of scripts are running at time 1, and y number of scripts are running at time2).
 * 
 
