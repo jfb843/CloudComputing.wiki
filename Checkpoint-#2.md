@@ -13,24 +13,19 @@ The percent error of our model is shown in the figure below between train datase
 * Write scripts to organize and download datasets
 * Plan how to evaluate model's performance
 * Start the architecture for building a linear regression model 
-* **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 5th
 *  Update on preliminary results for the initial model 
 *  Plan Midterm Presentation
-* **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 10th
 * Practiced Midterm Presentation
-* **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 12th
 * Finalized what features to develop
 * Decided on how to generate 100 datasets from existing datasets
 * Organized how to create scripts that will have multi-commands of varying datasets
 * Create a plan to tackle progressive deadlines by simulating different cluster configurations, submitting different amounts of work, and finding out the amount of resources that change dynamically at a given time
-* **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 17th
 * Met with the professor to discuss how to build on the feature set and answer questions on progressive deadlines
 * Finish compiling datasets and running script to generate 100 scripts to prepare for label space and modeling
-* **Attendees:** Amy, Heather, Jennifer, Sharmila 
 
 # Member's Work
 ### Amy He
