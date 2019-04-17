@@ -4,8 +4,8 @@
 ### March 29th
 * Write scripts to organize and download datasets
 * Plan how to evaluate model's performance
-* Start the architecture for building a linear regression model* 
-Attendees: Amy, Heather, Jennifer, Sharmila 
+* Start the architecture for building a linear regression model 
+* Attendees: Amy, Heather, Jennifer, Sharmila 
 ### April 5th
 *  Update on preliminary results for initial model 
 *  Plan Midterm Presentation
