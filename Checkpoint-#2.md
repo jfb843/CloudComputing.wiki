@@ -18,13 +18,13 @@
 * **Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 10th
 * Practiced Midterm Presentation
-*** Attendees:** Amy, Heather, Jennifer, Sharmila 
+* ** Attendees:** Amy, Heather, Jennifer, Sharmila 
 ### April 12th
 * Finalized what features to develop
 * Decided on how to generate 100 datasets from existing datasets
 * Organized how to create scripts that will have multi-commands of varying datasets
 * Create plan to tackle progressive deadlines by simulating different cluster configurations, submitting different amount of work, and finding out the amount of resources that changes dynamically at a given time
-*** Attendees:** Amy, Heather, Sharmila
+* ** Attendees:** Amy, Heather, Sharmila
 ### April 17th
 * Met with professor to discuss how to build on feature set and answer questions on progressive deadlines
 * Finish compiling datasets and running script to generate 100 scripts to prepare for label space and modeling
