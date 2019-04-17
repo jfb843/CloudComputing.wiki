@@ -51,3 +51,4 @@
 * Create research poster and write final paper 
 
 # Code Repository
+We will have our code on this GitHub repository. Commands are written on the README.
