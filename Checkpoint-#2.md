@@ -40,7 +40,6 @@
 ### Jennifer Baron
 * Wrote bash and python scripts to generate random datasets
 * Generated plots to visualize feature and label spaces
-* Wrote script ./run.sh for easy workflow pipeline
 
 ### Sharmila Tamby
 * Wrote bash and python scripts to generate random datasets
