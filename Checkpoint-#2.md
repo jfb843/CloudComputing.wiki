@@ -35,17 +35,19 @@
 
 
 ### Heather Han
-
+* Wrote script ./run.sh for easy workflow pipeline
 
 ### Jennifer Baron
 * Wrote bash and python scripts to generate random datasets
 * Generated plots to visualize feature and label spaces
+* Wrote script ./run.sh for easy workflow pipeline
 
 ### Sharmila Tamby
 * Wrote bash and python scripts to generate random datasets
 * Wrote script ./requirements.sh for easy setup
 * Generated feature space representing file information (file size, number of rows, number of columns)
-* Generate label space corresponding to each file and command (sort, max, min)
+* Generated label space representing file size and time labels (sort, max, min)
+* Reorganized github files to have descriptive names and summary of script
 
 # Results
 
@@ -66,4 +68,4 @@ We plan to evaluate the performance of our models using a training and test set.
 # Code Repository
 We will have our code on this GitHub repository. Commands are written on the README.
 
-[we need to add commands on the README]
+[[ we need to add commands on the README ]]
