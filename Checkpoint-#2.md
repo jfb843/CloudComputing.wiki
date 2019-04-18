@@ -38,13 +38,24 @@
 
 
 ### Jennifer Baron
-
+* Wrote bash and python scripts to generate random datasets
+* Generated plots to visualize feature and label spaces
 
 ### Sharmila Tamby
-
+* Wrote bash and python scripts to generate random datasets
+* Wrote script ./requirements.sh for easy setup
+* Generated feature space representing file information (file size, number of rows, number of columns)
+* Generate label space corresponding to each file and command (sort, max, min)
 
 # Results
 
+[[ Insert histogram of file sizes & file size vs sort/max/min time plots here ]]
+
+# Evaluation Plan
+We will evaluate model performance based off of the error plots. Previous studies of this kind (https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5598218) Next, they evaluate the usefulness of the predictions using mean absolute error, and confidence intervals to show the error distribution.
+We plan to evaluate the performance of our models using a training and test set. We will measure the percent error for each script. The metric evaluates how well the predicted run time compared to the true run time.
+
+[[ Insert error plots here?? ]]
 
 # Next Steps
 * Incorporate grep and sum commands to our multi-commands model 
