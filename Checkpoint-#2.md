@@ -7,7 +7,9 @@
 * From our original 52 datasets, we took in our TA's advice to use the existing datasets to generate > 100 datasets. We randomly duplicated all the files to create files of various sizes and also wrote scripts to properly concatenate various combinations of files together. With these 100 files, we split 70% of them into "train" files and the rest into "test" files. We then generated 100 scripts that has 1-3 commands of either sort, max, or min on random columns. For 70 of the scripts, it would randomly use different combinations of "train" files. For 30 of the scripts, it would randomly use different combinations of "test" files. 
 
 3. We planned on how we will tackle the progressive deadline problem by predicting resources dynamically over time (ie. as different workers are available, x number of scripts are running at time 1, and y number of scripts are running at time2).
-* [shar pls explain here]
+* Paper on progressive deadlines: http://www.cs.cmu.edu/~ksgardne/Infocom15.pdf
+* Progressive deadlines is a proposed solution to the problem of server-side scheduling for jobs that have different pieces. The paper describes an example: in the case of video streaming, consider two clients. Suppose one client requests content from a server with limited resources. Normally, if the content is not delivered by the deadline, the content is lost. However, the idea of progressive deadline is to develop progressive, or partial deadlines in which each piece of work has its own deadline. Thus, one just can have multiple deadlines. This way, even if one piece of a job is not completed by its deadline and lost, the subsequent pieces of the job still have the potential to be delivered on time if resources are available. This minimizes content loss.
+* We plan to implement progressive deadlines by modularizing the commands used in each script. Paralleling the idea of video streaming, we propose setting a different deadline for each command used in the scripts. This way, even if one command misses a deadline, the subsequent commands in the script can still be performed.
 
 # Meetings
 ### March 29th
