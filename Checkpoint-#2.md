@@ -36,13 +36,13 @@
 * Wrote script generate_scripts.py to generate 100 scripts with random commands and input files (the 100 scripts stored in folder /scripts)
 * Create scripts_info.csv to record the features and commands of each of the 100 scripts
 * Wrote create_labels.py to take in feature labels and time labels to compile as input going into ML model
-* Built preliminary linear regression model in models.py
+* Debugged linear regression model and wrote calculations for performance metrics in models.py
 * Organized plan on how to build feature space from single sort command to multi-commands and cluster configuration
 * Reorganize GitHub to separate results from Checkpoint 1
 
 ### Heather Han
 * Wrote script ./run.sh for easy workflow pipeline
-* Built preliminary linear regression and random forest model in models.py
+* Built linear regression and random forest model in models.py
 * Generated percent error plots for preliminary model with single sort commands on each file 
 
 ### Jennifer Baron
