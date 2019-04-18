@@ -10,7 +10,7 @@
 * Paper on progressive deadlines: http://www.cs.cmu.edu/~ksgardne/Infocom15.pdf
 * Progressive deadlines is a proposed solution to the problem of server-side scheduling for jobs that have different pieces. The paper describes an example: in the case of video streaming, consider two clients. Suppose one client requests content from a server with limited resources. Normally, if the content is not delivered by the deadline, the content is lost. However, the idea of progressive deadlines is to develop progressive, or partial deadlines in which each piece of work has its own deadline. Thus, one job can have multiple deadlines. This way, even if one piece of a job is not completed by its deadline and is lost, the subsequent pieces of the job still have the potential to be delivered on time. This minimizes content loss.
 * We plan to implement progressive deadlines by modularizing the commands used in each script. Paralleling the idea of video streaming, we propose setting a different deadline for each command used in the scripts. This way, even if one command misses a deadline, the subsequent commands in the script can still be performed.
-* We will compare the performance of predicting **one** time before submitting script versus predicting **many** times on modular tasks. 
+* We will compare the performance of predicting **one** time before submitting script versus predicting **many** times on modular tasks, simulating multiple predictions while one script is running. 
 
 # Meetings
 ### March 29th
