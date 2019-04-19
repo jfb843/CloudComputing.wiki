@@ -53,7 +53,7 @@
 * Wrote bash and python scripts to generate random datasets
 * Wrote script ./requirements.sh for easy setup
 * Generated information (file size, number of rows, number of columns) of >100 datasets in size_rows_cols.log
-* Generated information to visualize range of file sizes and its correlation with CPU on sort, max, min commands
+* Generated additional file features on time for sort, max, min commands
 * Reorganized GitHub files to have descriptive names and summary of script
 
 # Results
@@ -74,5 +74,3 @@ We plan to evaluate the performance of our models using a training and test set.
 
 # Code Repository
 We will have our code on this GitHub repository. Commands are written on the README.
-
-[[ we need to add commands on the README ]]
