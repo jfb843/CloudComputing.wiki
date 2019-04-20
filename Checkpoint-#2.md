@@ -33,7 +33,6 @@ We plan to evaluate the performance of our models using a training and test set.
 ### Amy He
 * Wrote script generate_scripts.py to generate 100 scripts with random commands and input files (the 100 scripts stored in folder /scripts)
 * Create scripts_info.csv to record the features and commands of each of the 100 scripts
-* Wrote create_labels.py to take in feature labels and time labels to compile as input going into ML model
 * Debugged linear regression model and wrote calculations for performance metrics in models.py
 * Organized plan on how to build feature space from single sort command to multi-commands and cluster configuration
 * Write up script instructions for README
