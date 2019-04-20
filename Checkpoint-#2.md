@@ -1,4 +1,8 @@
-# Current Project Status
+# Evaluation Plan
+We will evaluate model performance based off of the error plots. Previous studies of this kind (https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5598218) Next, they evaluate the usefulness of the predictions using mean absolute error, and confidence intervals to show the error distribution.
+We plan to evaluate the performance of our models using a training and test set. We will measure the percent error for each script. The metric evaluates how well the predicted run time compared to the true run time.
+
+# Current Project Status and Results
 1. We created our first linear regression model using **single sort** command on 52 datasets. 36 datasets were used to train our model, and the rest were used to test. 
 * The percent error of our model is shown in the figure below between train datasets and test datasets. In general, the model performed well on mid to large datasets and resulted in small percent errors. However, the performance varied for smaller datasets. In particular, we noticed a significant rise in percent error when file sizes dropped below 25 Kb in size.
 ![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/lr.png)
@@ -11,25 +15,6 @@
 * Progressive deadlines is a proposed solution to the problem of server-side scheduling for jobs that have different pieces. The paper describes an example: in the case of video streaming, consider two clients. Suppose one client requests content from a server with limited resources. Normally, if the content is not delivered by the deadline, the content is lost. However, the idea of progressive deadlines is to develop progressive, or partial deadlines in which each piece of work has its own deadline. Thus, one job can have multiple deadlines. This way, even if one piece of a job is not completed by its deadline and is lost, the subsequent pieces of the job still have the potential to be delivered on time. This minimizes content loss.
 * We plan to implement progressive deadlines by modularizing the commands used in each script. Paralleling the idea of video streaming, we propose setting a different deadline for each command used in the scripts. This way, even if one command misses a deadline, the subsequent commands in the script can still be performed.
 * We will compare the performance of predicting **one** time before submitting script versus predicting **many** times on one script, by making one prediction per modular task of that script. 
-
-# Meetings
-### March 29th
-* Write scripts to organize and download datasets
-* Plan how to evaluate model's performance
-* Start the architecture for building a linear regression model 
-### April 5th
-*  Update on preliminary results for the initial model 
-*  Plan Midterm Presentation
-### April 10th
-* Practiced Midterm Presentation
-### April 12th
-* Finalized what features to develop
-* Decided on how to generate 100 datasets from existing datasets
-* Organized how to create scripts that will have multi-commands of varying datasets
-* Create a plan to tackle progressive deadlines by simulating different cluster configurations, submitting different amounts of work, and finding out the amount of resources that change dynamically at a given time
-### April 17th
-* Met with the professor to discuss how to build on the feature set and answer questions on progressive deadlines
-* Finish compiling datasets and running script to generate 100 scripts to prepare for label space and modeling
 
 # Member's Work
 ### Amy He
@@ -56,15 +41,24 @@
 * Generated additional file features on time for sort, max, min commands
 * Reorganized GitHub files to have descriptive names and summary of script
 
-# Results
-
-[[ Insert histogram of file sizes & file size vs sort/max/min time plots here ]]
-
-# Evaluation Plan
-We will evaluate model performance based off of the error plots. Previous studies of this kind (https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5598218) Next, they evaluate the usefulness of the predictions using mean absolute error, and confidence intervals to show the error distribution.
-We plan to evaluate the performance of our models using a training and test set. We will measure the percent error for each script. The metric evaluates how well the predicted run time compared to the true run time.
-
-[[ Insert error plots here?? ]]
+# Meetings
+### March 29th
+* Write scripts to organize and download datasets
+* Plan how to evaluate model's performance
+* Start the architecture for building a linear regression model 
+### April 5th
+*  Update on preliminary results for the initial model 
+*  Plan Midterm Presentation
+### April 10th
+* Practiced Midterm Presentation
+### April 12th
+* Finalized what features to develop
+* Decided on how to generate 100 datasets from existing datasets
+* Organized how to create scripts that will have multi-commands of varying datasets
+* Create a plan to tackle progressive deadlines by simulating different cluster configurations, submitting different amounts of work, and finding out the amount of resources that change dynamically at a given time
+### April 17th
+* Met with the professor to discuss how to build on the feature set and answer questions on progressive deadlines
+* Finish compiling datasets and running script to generate 100 scripts to prepare for label space and modeling
 
 # Next Steps
 * Incorporate grep and sum commands to our multi-commands model 
