@@ -36,12 +36,17 @@ We plan to evaluate the performance of our models using a training and test set.
 * Wrote create_labels.py to take in feature labels and time labels to compile as input going into ML model
 * Debugged linear regression model and wrote calculations for performance metrics in models.py
 * Organized plan on how to build feature space from single sort command to multi-commands and cluster configuration
+* Write up script instructions for README
+* Wrote Wiki's Current Project Status, Meetings, and Next Steps
 * Reorganize GitHub to separate results from Checkpoint 1
 
 ### Heather Han
 * Wrote script ./run.sh for easy workflow pipeline
 * Built linear regression and random forest model in models.py
 * Generated percent error plots for preliminary model with single sort commands on each file 
+* Write up script instructions for README
+* Ran 100 scripts and labeled the CPU time resource for each script
+* Evaluated linear regression and random forest model by creating percent error and absolute error plots
 
 ### Jennifer Baron
 * Wrote bash and python scripts to generate random datasets
@@ -53,6 +58,8 @@ We plan to evaluate the performance of our models using a training and test set.
 * Generated information (file size, number of rows, number of columns) of >100 datasets in size_rows_cols.log
 * Generated additional file features on time for sort, max, min commands
 * Reorganized GitHub files to have descriptive names and summary of script
+* Write up script instructions for README
+* Wrote Wiki's Current Project Status
 
 # Meetings
 ### March 29th
