@@ -45,8 +45,8 @@ We plan to evaluate the performance of our models using a training and test set.
 * Built linear regression and random forest model in models.py
 * Generated percent error plots for preliminary model with single sort commands on each file 
 * Write up script instructions for README
-* Ran 100 scripts and labeled the CPU time resource for each script
-* Evaluated linear regression and random forest model by creating percent error and absolute error plots
+* Ran 100 scripts and labeled the CPU time resource for each script (in /models)
+* Evaluated linear regression and random forest model by creating percent error and absolute error plots (in/models)
 
 ### Jennifer Baron
 * Wrote bash and python scripts to generate random datasets
