@@ -10,6 +10,13 @@ We plan to evaluate the performance of our models using a training and test set.
 2. We created our more complex linear regression model using **multi-commands** on over 100 datasets. 
 * From our original 52 datasets, we took in our TA's advice to use the existing datasets to generate > 100 datasets. We randomly duplicated all the files to create files of various sizes and also wrote scripts to properly concatenate various combinations of files together. With these 100 files, we split 70% of them into "train" files and the rest into "test" files. We then generated 100 scripts that has 1-3 commands of either sort, max, or min on random columns. For 70 of the scripts, it would randomly use different combinations of "train" files. For 30 of the scripts, it would randomly use different combinations of "test" files. 
 
+* We decided that our features for each script will the number of a certain command, size of the input file a certain command will be running, and number of lines a certain command will be running. script_info.csv records these features. So, sort_num is the number of sort commands, sort_size is the total size of files that are being sorted, and sort_rows are the number of lines that are being sorted. 
+
+*We then run each of the 100 scripts, and recorded the CPU resource each of them needed. With these real CPU labels, we are able to build a model and see how our predicted CPU labels compare (as seen in the graphs below). 
+
+![](https://github.com/jfb843/CloudComputing/blob/master/model/LR.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/RF.png)
+
 3. We planned on how we will tackle the progressive deadline problem by predicting resources dynamically over time (ie. as different workers are available, x number of scripts are running at time 1, and y number of scripts are running at time 2).
 * Paper on progressive deadlines: http://www.cs.cmu.edu/~ksgardne/Infocom15.pdf
 * Progressive deadlines is a proposed solution to the problem of server-side scheduling for jobs that have different pieces. The paper describes an example: in the case of video streaming, consider two clients. Suppose one client requests content from a server with limited resources. Normally, if the content is not delivered by the deadline, the content is lost. However, the idea of progressive deadlines is to develop progressive, or partial deadlines in which each piece of work has its own deadline. Thus, one job can have multiple deadlines. This way, even if one piece of a job is not completed by its deadline and is lost, the subsequent pieces of the job still have the potential to be delivered on time. This minimizes content loss.
