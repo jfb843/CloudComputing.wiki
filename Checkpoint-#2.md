@@ -17,7 +17,11 @@ We plan to evaluate the performance of our models using a training and test set.
 ![](https://github.com/jfb843/CloudComputing/blob/master/model/LR.png)
 ![](https://github.com/jfb843/CloudComputing/blob/master/model/RF.png)
 
-* We continued to notice a bigger percent error for the smallest files. However, by adding more features in this checkpoint, we do see a significant decrease in the error size compared to a single feature of file size from the first checkpoint. Even when we added multi-commands, the features for each command were able to capture enough information to make good predictions. We also see a better performance in Regression Tree compared to Linear Regression. 
+* We continued to notice a bigger percent error for the smallest files. However, by adding more features in this checkpoint, we do see a significant decrease in the error size compared to a single feature of file size from the first checkpoint. Even when we added multi-commands, the features for each command were able to capture enough information to make good predictions. We also see a better performance in Random Forest compared to Linear Regression. 
+
+* The absolute error in seconds are graphed below. Most of them are below 100 seconds, even with scripts that take hundreds, sometimes thousands of seconds to finish running. However, we plan to increase the runtime of these scripts by adding more commands on each script. 
+![](https://github.com/jfb843/CloudComputing/blob/master/model/LR_hist.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/RF_hist.png)
 
 3. We planned on how we will tackle the progressive deadline problem by predicting resources dynamically over time (ie. as different workers are available, x number of scripts are running at time 1, and y number of scripts are running at time 2).
 * Paper on progressive deadlines: http://www.cs.cmu.edu/~ksgardne/Infocom15.pdf
@@ -71,8 +75,9 @@ We plan to evaluate the performance of our models using a training and test set.
 
 # Next Steps
 * Incorporate grep and sum commands to our multi-commands model 
+* Increase the number of commands in each script from 1-3 to 5-7 to test performance on scripts with longer runtimes
 * Include amount of resources available in the cluster as features: We will change cluster configuration such as number of workers for the job, and see whether model can predict resources in various configurations and adapt. 
-* We are currently assuming that each script has the full resources. We will also want to predict script's CPU resource when other scripts are concurrently running at the same time. This will help towards our progressive deadline goal, because we are testing whether a ML model can dynamically predict resources as varying number of scripts run at at time, instead of making one prediction in the beginning of how long a script will take.
+* We are currently assuming that each script has the full resources. We will also want to predict script's CPU resource when other scripts are concurrently running at the same time. This will help towards our progressive deadline goal, because we are testing whether a ML model can dynamically predict resources as varying number of scripts run at at time, instead of making one prediction in the beginning of how long a script will take. As mentioned previously, we will then compare the performance of predicting **one** time before submitting script versus predicting **many** times on one script, by making one prediction per modular task of that script. 
 * Create research poster and write final paper 
 
 # Code Repository
