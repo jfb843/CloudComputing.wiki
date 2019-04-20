@@ -1,6 +1,6 @@
 # Evaluation Plan
 We will evaluate model performance based off of the error plots. Previous studies of this kind (https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5598218) Next, they evaluate the usefulness of the predictions using mean absolute error, and confidence intervals to show the error distribution.
-We plan to evaluate the performance of our models using a training and test set. We will measure the percent error for each script. The metric evaluates how well the predicted run time compared to the true run time.
+We plan to evaluate the performance of our models using a training and test set. We will measure the percent error for each script. The metric evaluates how well the predicted CPU resource compared to the true CPU resource.
 
 # Current Project Status and Results
 1. We created our first linear regression model using **single sort** command on 52 datasets. 36 datasets were used to train our model, and the rest were used to test. 
@@ -12,10 +12,12 @@ We plan to evaluate the performance of our models using a training and test set.
 
 * We decided that our features for each script will the number of a certain command, size of the input file a certain command will be running, and number of lines a certain command will be running. script_info.csv records these features. So, sort_num is the number of sort commands, sort_size is the total size of files that are being sorted, and sort_rows are the number of lines that are being sorted. 
 
-*We then run each of the 100 scripts, and recorded the CPU resource each of them needed. With these real CPU labels, we are able to build a model and see how our predicted CPU labels compare (as seen in the graphs below). 
+* We then run each of the 100 scripts, and recorded the CPU resource each of them needed. With these real CPU labels, we are able to build a model and see how our predicted CPU labels compare (as seen in the graphs below). 
 
 ![](https://github.com/jfb843/CloudComputing/blob/master/model/LR.png)
 ![](https://github.com/jfb843/CloudComputing/blob/master/model/RF.png)
+
+* We continued to notice a bigger percent error for the smallest files. However, by adding more features in this checkpoint, we do see a significant decrease in the error size compared to a single feature of file size from the first checkpoint. Even when we added multi-commands, the features for each command were able to capture enough information to make good predictions. We also see a better performance in Regression Tree compared to Linear Regression. 
 
 3. We planned on how we will tackle the progressive deadline problem by predicting resources dynamically over time (ie. as different workers are available, x number of scripts are running at time 1, and y number of scripts are running at time 2).
 * Paper on progressive deadlines: http://www.cs.cmu.edu/~ksgardne/Infocom15.pdf
