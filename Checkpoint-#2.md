@@ -50,6 +50,7 @@ We plan to evaluate the performance of our models using a training and test set.
 ### Jennifer Baron
 * Wrote bash and python scripts to generate random datasets
 * Generated plots to visualize range of file sizes and its correlation with CPU on sort, max, min commands
+* Wrote script ./run.sh for easy workflow pipeline
 
 ### Sharmila Tamby
 * Wrote bash and python scripts to generate random datasets
