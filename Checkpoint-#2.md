@@ -4,6 +4,12 @@ We plan to evaluate the performance of our models using a training and test set.
 
 # Current Project Status and Results
 1. We created our first linear regression model using **single sort** command on 52 datasets. 36 datasets were used to train our model, and the rest were used to test. 
+* Below is a histogram of the file sizes and graphs that depict file size vs. sort/max/min time plots
+![](https://github.com/jfb843/CloudComputing/blob/master/model/FileSizeHistogram.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/SortTime.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/MaxSortTime.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/MinSortTime.png)
+
 * The percent error of our model is shown in the figure below between train datasets and test datasets. In general, the model performed well on mid to large datasets and resulted in small percent errors. However, the performance varied for smaller datasets. In particular, we noticed a significant rise in percent error when file sizes dropped below 25 Kb in size.
 ![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/lr.png)
 
