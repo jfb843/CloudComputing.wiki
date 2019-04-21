@@ -18,8 +18,8 @@ We plan to evaluate the performance of our models using a training and test set.
 <p align="center">
   <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/FileSizeHistogram.png" width="500">
   <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/SortTime.png" width="500">
-  <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/MaxSortTime.png" width="500">
-  <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/MinSortTime.png" width="500">
+  <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/MaxTime.png" width="500">
+  <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/MinTime.png" width="500">
 </p>
 
 ### 3. We created our more complex linear regression model using **multi-commands** on over 100 datasets. 
