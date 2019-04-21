@@ -4,11 +4,6 @@ We plan to evaluate the performance of our models using a training and test set.
 
 # Current Project Status and Results
 1. We created our first linear regression model using **single sort** command on 52 datasets. 36 datasets were used to train our model, and the rest were used to test. 
-* Below is a histogram of the file sizes and graphs that depict file size vs. sort/max/min time plots
-![](https://github.com/jfb843/CloudComputing/blob/master/model/FileSizeHistogram.png)
-![](https://github.com/jfb843/CloudComputing/blob/master/model/SortTime.png)
-![](https://github.com/jfb843/CloudComputing/blob/master/model/MaxSortTime.png)
-![](https://github.com/jfb843/CloudComputing/blob/master/model/MinSortTime.png)
 
 * The percent error of our model is shown in the figure below between train datasets and test datasets. In general, the model performed well on mid to large datasets and resulted in small percent errors. However, the performance varied for smaller datasets. In particular, we noticed a significant rise in percent error when file sizes dropped below 25 Kb in size.
 ![](https://github.com/jfb843/CloudComputing/blob/master/checkpt1/lr.png)
@@ -17,6 +12,12 @@ We plan to evaluate the performance of our models using a training and test set.
 * From our original 52 datasets, we took in our TA's advice to use the existing datasets to generate > 100 datasets. We randomly duplicated all the files to create files of various sizes and also wrote scripts to properly concatenate various combinations of files together. With these 100 files, we split 70% of them into "train" files and the rest into "test" files. We then generated 100 scripts that has 1-3 commands of either sort, max, or min on random columns. For 70 of the scripts, it would randomly use different combinations of "train" files. For 30 of the scripts, it would randomly use different combinations of "test" files. 
 
 * We decided that our features for each script will be the number of a certain command, size of the input file a certain command will be running, and number of lines a certain command will be running. script_info.csv records these features. So, sort_num is the number of sort commands, sort_size is the total size of files that are being sorted, and sort_rows are the number of lines that are being sorted. 
+
+* Below is a histogram of the file sizes and graphs that depict file size vs. sort/max/min time plots
+![](https://github.com/jfb843/CloudComputing/blob/master/model/FileSizeHistogram.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/SortTime.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/MaxSortTime.png)
+![](https://github.com/jfb843/CloudComputing/blob/master/model/MinSortTime.png)
 
 * We then run each of the 100 scripts, and recorded the CPU resource each of them needed. With these real CPU labels, we are able to build a model and see how our predicted CPU labels compare (as seen in the graphs below). 
 
