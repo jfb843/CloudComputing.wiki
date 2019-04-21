@@ -14,9 +14,9 @@ We plan to evaluate the performance of our models using a training and test set.
 * From our original 52 datasets, we took in our TA's advice to use the existing datasets to generate > 100 datasets. We randomly duplicated all the files to create files of various sizes and also wrote scripts to properly concatenate various combinations of files together. With these 100 files, we split 70% of them into "train" files and the rest into "test" files. 
 
 * Below is a histogram of the file sizes and graphs that depict file size vs. sort/max/min time plots. Correlations for each graph is as follows:
-** File size and sort time: .93
-** File size and max time: .98
-** File size and min time: .98
+* File size and sort time: .93
+* File size and max time: .98
+* File size and min time: .98
 
 <p align="center">
   <img src="https://github.com/jfb843/CloudComputing/blob/master/data_exploration/FileSizeHistogram.png" width="500">
