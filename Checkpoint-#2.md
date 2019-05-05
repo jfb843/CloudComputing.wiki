@@ -111,8 +111,8 @@ We plan to evaluate the performance of our models using a training and test set.
 # Next Steps
 * Incorporate grep commands to our multi-commands model 
 * Increase the number of commands in each script from 1-3 to 5-7 to test performance on scripts with longer runtimes
-* Include amount of resources available in the cluster as features: We will change cluster configuration such as number of workers for the job, and see whether model can predict resources in various configurations and adapt. 
 * We are currently assuming that each script has the full resources. We will also want to predict script's CPU resource when other scripts are concurrently running at the same time. This will help towards our progressive deadline goal, because we are testing whether a ML model can dynamically predict resources as varying number of scripts run at at time, instead of making one prediction in the beginning of how long a script will take. As mentioned previously, we will then compare the performance of predicting **one** time before submitting script versus predicting **many** times on one script, by making one prediction per modular task of that script. 
+* **[Stretch Goal-Optional]** Include amount of resources available in the cluster as features: We will change cluster configuration such as number of workers for the job, and see whether model can predict resources in various configurations and adapt. 
 * Create research poster and write final paper 
 
 # Code Repository
